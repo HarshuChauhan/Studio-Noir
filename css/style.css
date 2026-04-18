@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050505;
+  color: #edeae3;
+  font-family: 'Playfair Display', serif;
+}
+
+/* =====================
+   HEADER
+===================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(5,5,5,0.85);
+  z-index: 10;
+  font-weight: 400;
+}
+
+.site-header .logo {
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  color: #c2a14d;
+}
+
+.nav-links a {
+  color: #edeae3;
+  margin-left: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #c2a14d;
+}
+
+/* =====================
+   SECTION 1: BLACK HERO
+===================== */
+.royal-hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: #050505;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+}
+
+#dotsCanvas { z-index: 1; }
+#sparkCanvas { z-index: 2; }
+
+.hero-content {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3.2rem;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.hero-content h2 {
+  font-size: 1.4rem;
+  margin-top: 12px;
+  color: #c2a14d;
+}
+
+/* =====================
+   SECTION 2: VIDEO HERO
+===================== */
+.video-hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000; /* fallback */
+}
+
+.video-hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* ensure whole video is visible */
+  max-height: 100vh;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35); /* subtle overlay for text readability */
+  pointer-events: none; /* allows interaction on video */
+}
+
+
+/* =====================
+   TRUST STRIP
+===================== */
+.trust {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  background: #0a0a0a;
+  font-family: 'Inter', sans-serif;
+}
+
+/* =====================
+   SERVICES
+===================== */
+.services {
+  padding: 80px 10%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* FIXED CARD HEIGHT AND IMAGE COVER */
+.service-card {
+  position: relative;
+  overflow: hidden;
+  height: 320px; /* fixed card height */
+  border-radius: 12px;
+}
+
+.service-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ensures image covers card without distortion */
+  transition: transform 0.6s ease;
+}
+
+.service-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.service-card:hover img {
+  transform: scale(1.05);
+}
+
+.service-card:hover .service-overlay {
+  opacity: 1;
+}
+
+
+/* =====================
+   FOOTER
+===================== */
+.site-footer {
+  background: #050505;
+  color: #edeae3;
+  padding: 60px 10%;
+  font-family: 'Inter', sans-serif;
+}
+
+.site-footer .footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.site-footer .logo {
+  font-size: 1.6rem;
+  color: #c2a14d;
+  margin-bottom: 12px;
+}
+
+.footer-left p {
+  color: #edeae3;
+  opacity: 0.8;
+}
+
+.footer-right h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #c2a14d;
+}
+
+.footer-right p {
+  margin-bottom: 6px;
+  opacity: 0.8;
+}
+
+.footer-right .social-links a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #edeae3;
+  transition: color 0.3s ease;
+}
+
+.footer-right .social-links a:hover {
+  color: #c2a14d;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+}
